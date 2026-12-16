@@ -53,8 +53,8 @@ In `main.tex`, set your paper details before `\begin{document}` and call `\maket
 \robotixxrunningtitle{Short Running Title}
 
 \robotixxauthors{%
-    \textbf{First Author}$^{1\dagger}$ \quad
-    \textbf{Second Author}$^{1}$
+    \robotixxauthor{\textbf{First Author}}{first@gmu.edu}$^{1\dagger}$ \quad
+    \robotixxauthor{\textbf{Second Author}}{second@gmu.edu}$^{1}$
 }
 
 \robotixxaffiliations{%
@@ -82,6 +82,8 @@ In `main.tex`, set your paper details before `\begin{document}` and call `\maket
 
 \end{document}
 ```
+
+Use `\robotixxauthor{Author Name}{author@gmu.edu}` inside `\robotixxauthors` to make an author's name a clickable email link in the PDF. Keep affiliation and equal-contribution superscripts outside the command. Plain author names are still supported.
 
 ### 3. Template Options
 
